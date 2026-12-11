@@ -44,7 +44,7 @@ store = SQLiteMemoryStore("memory.db")
 co_access = CoAccessTracker("co_access.json")
 
 store.store(MemoryNode("Prefers British English", memory_type=MemoryType.SEMANTIC, is_core=True))
-store.store(MemoryNode("Asked about OU registration dates", memory_type=MemoryType.EPISODIC, tier=MemoryTier.WORKING))
+store.store(MemoryNode("Asked about train times to Leeds", memory_type=MemoryType.EPISODIC, tier=MemoryTier.WORKING))
 
 # when memories are used together in a prompt
 co_access.record([m.id for m in store.get_recent(5)])
